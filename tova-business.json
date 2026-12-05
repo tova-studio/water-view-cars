@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-05T23:07:38.008Z",
+  "slug": "waterviewcars",
+  "name": "Water View Cars",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Car dealers",
+    "niche": "car dealers",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "0508 982277",
+    "email": "sales@wvc.kiwi",
+    "address": "1030G Ferry Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/329540717217225"
+  },
+  "about": {
+    "overview": "Welcome to Water View Cars, you will find us out opposite the water in Ferrymead. We are a small family company with over a decade of experience in the Canterbury motor trade. We strive to offer a relaxed environment, a stress free and enjoyable way to purchase your new vehicle.",
+    "services": [
+      "Onsite Easy Finance",
+      "Free Delivery to anywhere in the South Island",
+      "Translate our website"
+    ]
+  },
+  "before": {
+    "url": "https://www.waterviewcars.co.nz/",
+    "domain": "waterviewcars.co.nz",
+    "finalUrl": "https://www.waterviewcars.co.nz/",
+    "title": "Quality Used Vehicles | Water View Cars",
+    "pages": 14,
+    "score": 51,
+    "assessedAt": "2026-12-05T11:00:58.670Z",
+    "issues": [
+      {
+        "id": "legacy-markup",
+        "title": "Built with legacy page techniques",
+        "evidence": "1 deprecated tags and 0 layout tables found (modern sites use responsive CSS)."
+      },
+      {
+        "id": "broken-links",
+        "title": "Broken links",
+        "evidence": "1 of 8 checked links fail, e.g. https://www.waterviewcars.co.nz/sell."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "7 of 9 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/water-view-cars/",
+    "repoUrl": "https://github.com/tova-studio/water-view-cars",
+    "generator": "claude",
+    "accent": "#004f9e",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-05T23:07:38.009Z"
+  }
+}
